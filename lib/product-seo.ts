@@ -66,9 +66,13 @@ export function productPageCopy(product: { name: string; category: string; sport
     const label = sportLabel(product.sport)
     const noun = `${label.toLowerCase()} jersey`
     return {
-      heading: isClubCategory(product.category) ? `Custom ${label} Club Jerseys` : `Custom ${label} Jerseys`,
+      heading: isClubCategory(product.category)
+        ? sportKey(product.sport) === "club" ? "Custom Club Jerseys" : `Custom ${label} Club Jerseys`
+        : `Custom ${label} Jerseys`,
       title: isClubCategory(product.category)
-        ? `Custom ${label} Club Jerseys in Nepal | GTS`
+        ? sportKey(product.sport) === "club"
+          ? "Custom Club Jerseys in Nepal | GTS"
+          : `Custom ${label} Club Jerseys in Nepal | GTS`
         : brandTitle(`Custom ${label} Jersey Printing in Nepal`),
       eyebrow: `Jersey printing · ${LOCATION}`,
       noun,
