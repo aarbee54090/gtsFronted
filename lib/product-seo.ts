@@ -191,9 +191,9 @@ export function categoryPageCopy(category: string, sports: string[]): CategoryPa
 
   if (kind === "jersey") {
     return {
-      heading: isClubCategory(category) ? "Custom Club Jerseys" : "Custom Team Jerseys",
+      heading: isClubCategory(category) ? "Club Jerseys for Teams" : "Custom Team Jerseys",
       title: isClubCategory(category)
-        ? "Custom Club Jerseys in Nepal | GTS"
+        ? "Club Team Jersey Printing in Nepal | GTS"
         : brandTitle("Custom Team Jerseys in Nepal"),
       eyebrow: `Jersey printing · ${LOCATION}`,
       description:
