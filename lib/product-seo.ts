@@ -14,6 +14,10 @@ import { brandTitle, toMetaDescription } from "./seo"
 import { sportKey, sportLabel } from "./sports"
 import { tidyIfLowercase } from "./text"
 
+function isClubCategory(category: string): boolean {
+  return /\bclub\b/i.test(category)
+}
+
 type ProductKind = "jersey" | "t-shirt" | "hoodie" | "other"
 
 function productKind(category: string, sport: string): ProductKind {
@@ -62,8 +66,14 @@ export function productPageCopy(product: { name: string; category: string; sport
     const label = sportLabel(product.sport)
     const noun = `${label.toLowerCase()} jersey`
     return {
-      heading: `Custom ${label} Jerseys`,
-      title: brandTitle(`Custom ${label} Jersey Printing in Nepal`),
+      heading: isClubCategory(product.category)
+        ? sportKey(product.sport) === "club" ? "Custom Club Jerseys" : `Custom ${label} Club Jerseys`
+        : `Custom ${label} Jerseys`,
+      title: isClubCategory(product.category)
+        ? sportKey(product.sport) === "club"
+          ? "Custom Club Jerseys in Nepal | GTS"
+          : `Custom ${label} Club Jerseys in Nepal | GTS`
+        : brandTitle(`Custom ${label} Jersey Printing in Nepal`),
       eyebrow: `Jersey printing · ${LOCATION}`,
       noun,
       nounPlural: `${noun}s`,
@@ -181,8 +191,10 @@ export function categoryPageCopy(category: string, sports: string[]): CategoryPa
 
   if (kind === "jersey") {
     return {
-      heading: "Custom Team Jerseys",
-      title: brandTitle("Custom Team Jerseys in Nepal"),
+      heading: isClubCategory(category) ? "Club Jerseys for Teams" : "Custom Team Jerseys",
+      title: isClubCategory(category)
+        ? "Club Team Jersey Printing in Nepal | GTS"
+        : brandTitle("Custom Team Jerseys in Nepal"),
       eyebrow: `Jersey printing · ${LOCATION}`,
       description:
         toMetaDescription(

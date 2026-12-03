@@ -18,6 +18,8 @@ const FOOTBALL = { name: "Football Custom Design jersey", category: "Jerseys Cus
 const ESPORTS = { name: "E-sports Custom Jersey Design", category: "Jerseys Custom Designed", sport: "e-sports" }
 const TSHIRT = { name: "T-shirt", category: "T-shirt Custom Designed", sport: "t-shirt" }
 const HOODIE = { name: "Hoodie Custom Design", category: "Hoodie  custom designed", sport: "Hoodie" }
+const CLUB_JERSEY = { name: "Club Jersey", category: "Club Jerseys", sport: "club" }
+const CLUB_FOOTBALL = { name: "Football Club Jersey", category: "Club Jerseys", sport: "Football" }
 const JERSEY_TIERS = [
   { minQty: 1, maxQty: 2, price: 2000 },
   { minQty: 3, maxQty: 5, price: 1500 },
@@ -44,6 +46,13 @@ describe("product page copy", () => {
     expect(copy.heading).toBe("Custom Football Jerseys")
     expect(copy.eyebrow).toBe("Jersey printing · Kathmandu, Nepal")
     expect(copy.noun).toBe("football jersey")
+  })
+
+  it("gives club jersey category pages and their sport pages distinct titles", () => {
+    expect(categoryPageCopy("Club Jerseys", ["club", "football"]).title).toBe("Club Team Jersey Printing in Nepal | GTS")
+    expect(productPageCopy(CLUB_JERSEY).title).toBe("Custom Club Jerseys in Nepal | GTS")
+    expect(productPageCopy(CLUB_FOOTBALL).title).toBe("Custom Football Club Jerseys in Nepal | GTS")
+    expect(productPageCopy(CLUB_FOOTBALL).title).not.toBe(productPageCopy(FOOTBALL).title)
   })
 
   it("writes sports the way people search for them", () => {
