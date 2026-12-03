@@ -15,7 +15,7 @@ import { sportKey, sportLabel } from "./sports"
 import { tidyIfLowercase } from "./text"
 
 function isClubCategory(category: string): boolean {
-  return /\\bclub\\b/i.test(category)
+  return /\bclub\b/i.test(category)
 }
 
 type ProductKind = "jersey" | "t-shirt" | "hoodie" | "other"
