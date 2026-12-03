@@ -49,7 +49,7 @@ describe("product page copy", () => {
   })
 
   it("gives club jersey category pages and their sport pages distinct titles", () => {
-    expect(categoryPageCopy("Club Jerseys", ["club", "football"]).title).toBe("Custom Club Jerseys in Nepal | GTS")
+    expect(categoryPageCopy("Club Jerseys", ["club", "football"]).title).toBe("Club Team Jersey Printing in Nepal | GTS")
     expect(productPageCopy(CLUB_JERSEY).title).toBe("Custom Club Jerseys in Nepal | GTS")
     expect(productPageCopy(CLUB_FOOTBALL).title).toBe("Custom Football Club Jerseys in Nepal | GTS")
     expect(productPageCopy(CLUB_FOOTBALL).title).not.toBe(productPageCopy(FOOTBALL).title)
