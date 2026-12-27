@@ -61,6 +61,10 @@ export const metadata: Metadata = {
   ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
     ? { verification: { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION } }
     : {}),
+  // Pinterest domain ownership verification.
+  other: {
+    "p:domain_verify": "b8b23cd56b1f1b27ef9905ac64545e3c",
+  },
 };
 
 export const viewport: Viewport = {
