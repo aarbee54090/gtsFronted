@@ -61,9 +61,10 @@ export const metadata: Metadata = {
   ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
     ? { verification: { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION } }
     : {}),
-  // Pinterest domain ownership verification.
+  // Pinterest and Bing domain ownership verification.
   other: {
     "p:domain_verify": "b8b23cd56b1f1b27ef9905ac64545e3c",
+    "msvalidate.01": "D680F3252A8E25826427B244E7AC10CA",
   },
 };
 
