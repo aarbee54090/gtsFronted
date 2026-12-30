@@ -63,7 +63,11 @@ export function productPageCopy(product: { name: string; category: string; sport
     const noun = `${label.toLowerCase()} jersey`
     return {
       heading: `Custom ${label} Jerseys`,
-      title: brandTitle(`Custom ${label} Jersey Printing in Nepal`),
+      title: brandTitle(
+        /club/i.test(product.category)
+          ? `Custom Club ${label} Jerseys in Nepal`
+          : `Custom ${label} Jersey Printing in Nepal`,
+      ),
       eyebrow: `Jersey printing · ${LOCATION}`,
       noun,
       nounPlural: `${noun}s`,
@@ -182,7 +186,7 @@ export function categoryPageCopy(category: string, sports: string[]): CategoryPa
   if (kind === "jersey") {
     return {
       heading: "Custom Team Jerseys",
-      title: brandTitle("Custom Team Jerseys in Nepal"),
+      title: brandTitle(/club/i.test(category) ? "Custom Club Jerseys in Nepal" : "Custom Team Jerseys in Nepal"),
       eyebrow: `Jersey printing · ${LOCATION}`,
       description:
         toMetaDescription(
