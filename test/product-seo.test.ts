@@ -38,6 +38,12 @@ describe("money", () => {
 })
 
 describe("product page copy", () => {
+  it("gives club jersey pages distinct titles from the general team jersey pages", () => {
+    const club = productPageCopy({ name: "Football Custom Design jersey", category: "Club Jerseys", sport: "Football" })
+    expect(club.title).toBe("Custom Club Football Jerseys in Nepal | GoalThali Sports")
+    expect(club.title).not.toBe(productPageCopy(FOOTBALL).title)
+  })
+
   it("titles jersey pages by sport, not by the admin's product name", () => {
     const copy = productPageCopy(FOOTBALL)
     expect(copy.title).toBe("Custom Football Jersey Printing in Nepal | GoalThali Sports")
@@ -120,6 +126,13 @@ describe("category page copy", () => {
     expect(copy.title).toBe("Custom Team Jerseys in Nepal | GoalThali Sports")
     expect(copy.description).toContain("football, cricket and esports")
     expect(copy.description.length).toBeLessThanOrEqual(160)
+  })
+
+  it("distinguishes the club jersey picker from the general jersey picker", () => {
+    const club = categoryPageCopy("Club Jerseys", ["Football"])
+    const general = categoryPageCopy("Jerseys Custom Designed", ["Football", "Cricket"])
+    expect(club.title).toBe("Custom Club Jerseys in Nepal | GoalThali Sports")
+    expect(club.title).not.toBe(general.title)
   })
 
   it("uses a style prompt for non-jersey categories", () => {
