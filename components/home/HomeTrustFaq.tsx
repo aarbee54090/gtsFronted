@@ -58,7 +58,7 @@ const FAQ = [
   {
     question: "How do I place and track an order?",
     answer:
-      "Choose a design or upload your own, customize the options and player details, review the live price, then place the order with a 40% advance. After checkout, use your Order ID to follow its progress. See our How It Works guide for the full process.",
+      "Choose a design or upload your own, customize the options and player details, review the live price, then place the order with a 50% advance. After checkout, use your Order ID to follow its progress. See our How It Works guide for the full process.",
   },
   {
     question: "Do you deliver outside Kathmandu?",
