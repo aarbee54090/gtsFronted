@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import { Hero } from "@/components/landing/Hero"
 import { ProductRange } from "@/components/home/ProductRange"
+import { HomeTrustFaq } from "@/components/home/HomeTrustFaq"
 import { HubSection } from "@/components/home/HubSection"
 import { VisitCta } from "@/components/home/VisitCta"
 import { SiteShell } from "@/components/site/SiteShell"
@@ -44,6 +45,7 @@ export default async function Home() {
       <JsonLd data={jsonLd(organizationNode(profileUrls, contact), webSiteNode())} />
       <Hero whatsapp={contact?.whatsapp} />
       <ProductRange cards={resolveMainProductCards(mainProducts, categories)} products={products} />
+      <HomeTrustFaq />
       <HubSection sectionImages={sectionImages} platforms={platforms} />
       <VisitCta contact={contact} />
     </SiteShell>
