@@ -8,7 +8,7 @@ import { whatsappLink } from "@/lib/site"
 const FACTS = [
   "Explore 13,000+ designs or upload your own",
   "Choose options and see your price as you customize",
-  "Place your order with a 40% advance",
+  "Place your order with a 50% advance",
   "Track your order online with your Order ID",
 ]
 
