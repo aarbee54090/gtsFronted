@@ -64,12 +64,12 @@ describe("CheckoutPage", () => {
     })
   })
 
-  it("calculates the 40% advance / 60% balance split correctly", async () => {
+  it("calculates the 50% advance / 50% balance split correctly", async () => {
     saveOrderDraft(sampleDraft)
     render(<CheckoutPage />)
     await waitFor(() => {
-      expect(screen.getByText("Rs 400")).toBeInTheDocument()
-      expect(screen.getByText("Rs 600")).toBeInTheDocument()
+      expect(screen.getByText("Rs 500")).toBeInTheDocument()
+      expect(screen.getByText("Rs 500")).toBeInTheDocument()
     })
   })
 
