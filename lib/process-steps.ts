@@ -1,5 +1,5 @@
 // How ordering works, step by step. These describe what the site actually
-// does (catalog -> customizer -> live quote -> checkout with a 40% advance
+// does (catalog -> customizer -> live quote -> checkout with a 50% advance
 // receipt -> admin review -> tracking by Order ID), so the same wording is
 // used on /process and in the homepage summary. Change the flow, change this.
 
@@ -34,10 +34,10 @@ export const PROCESS_STEPS: ProcessStep[] = [
   },
   {
     key: "advance",
-    title: "Pay 40% to order",
-    summary: "Place the order with a 40% advance.",
+    title: "Pay 50% to order",
+    summary: "Place the order with a 50% advance.",
     detail:
-      "Check out with your contact details and delivery address, pay the 40% advance using one of the listed payment methods, and upload your payment receipt. A GTS account (name, phone, address) is needed to place an order.",
+      "Check out with your contact details and delivery address, pay the 50% advance using one of the listed payment methods, and upload your payment receipt. A GTS account (name, phone, address) is needed to place an order.",
   },
   {
     key: "review",
@@ -54,7 +54,7 @@ export const PROCESS_STEPS: ProcessStep[] = [
   {
     key: "receive",
     title: "Get your kit",
-    summary: "Pay the remaining 60% and receive your order.",
-    detail: "The remaining 60% is due once your order is ready, then your kit is handed over or delivered anywhere in Nepal.",
+    summary: "Pay the remaining 50% and receive your order.",
+    detail: "The remaining 50% is due once your order is ready, then your kit is handed over or delivered anywhere in Nepal.",
   },
 ]
