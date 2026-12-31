@@ -72,16 +72,16 @@ export function ProductOverview({ copy, designCount, fromPrice, prices, related,
           </p>
         </Topic>
 
-        <Topic title="How ordering works" hint="40% advance, then delivery anywhere in Nepal">
+        <Topic title="How ordering works" hint="50% advance, then delivery anywhere in Nepal">
           <ol className="flex list-decimal flex-col gap-2 pl-5 text-sm leading-snug text-[var(--color-text-gray)] marker:font-bold marker:text-[var(--color-brand-green)]">
             <li>
               {designCount > 0 ? "Pick a design above or upload your own" : "Upload your design above"}, then customize it
               {prices ? " - your price updates as you go." : ", then ask us for a quote on WhatsApp."}
             </li>
-            <li>Order with a 40% advance - we review every order before production.</li>
+            <li>Order with a 50% advance - we review every order before production.</li>
             <li>
               We make your order (at least 2 days) and deliver anywhere in Nepal. Track it with your Order ID; the
-              remaining 60% is due when it&apos;s ready.
+              remaining 50% is due when it&apos;s ready.
             </li>
           </ol>
           <Link

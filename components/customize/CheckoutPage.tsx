@@ -208,7 +208,7 @@ export function CheckoutPage() {
     )
   }
 
-  const advanceAmount = Math.round(draft.quote.total * 0.4)
+  const advanceAmount = Math.round(draft.quote.total * 0.5)
   const remainingAmount = draft.quote.total - advanceAmount
   const canConfirm = Boolean(
     receiptFile && name.trim() && phone.trim() && address.trim() && selectedMethod && !submitting
@@ -272,13 +272,13 @@ export function CheckoutPage() {
           Payment Split
         </h2>
         <div className="flex justify-between text-sm">
-          <span className="text-[var(--color-text-gray)]">Advance (40%) — pay now</span>
+          <span className="text-[var(--color-text-gray)]">Advance (50%) — pay now</span>
           <span className="font-bold text-[var(--color-brand-green)]">
             {formatMoney(draft.quote.currency, advanceAmount)}
           </span>
         </div>
         <div className="flex justify-between text-sm">
-          <span className="text-[var(--color-text-gray)]">Balance (60%) — on completion</span>
+          <span className="text-[var(--color-text-gray)]">Balance (50%) — on completion</span>
           <span className="font-bold text-white">
             {formatMoney(draft.quote.currency, remainingAmount)}
           </span>

@@ -11,7 +11,7 @@ import { breadcrumbNode, jsonLd } from "@/lib/structured-data"
 export const metadata: Metadata = pageMetadata({
   title: brandTitle("How Custom Jersey Orders Work: 7 Steps"),
   description:
-    "How ordering custom jerseys from GoalThali Sports works: choose a design, see your price, pay a 40% advance, then track production and delivery across Nepal.",
+    "How ordering custom jerseys from GoalThali Sports works: choose a design, see your price, pay a 50% advance, then track production and delivery across Nepal.",
   path: "/process",
 })
 
@@ -54,8 +54,8 @@ const FAQ: { question: string; answer: React.ReactNode }[] = [
     question: "How do I pay?",
     answer: (
       <>
-        You pay a 40% advance when you place the order, using one of the payment methods shown at checkout, and upload
-        your payment receipt. The remaining 60% is due when your order is ready.
+        You pay a 50% advance when you place the order, using one of the payment methods shown at checkout, and upload
+        your payment receipt. The remaining 50% is due when your order is ready.
       </>
     ),
   },
