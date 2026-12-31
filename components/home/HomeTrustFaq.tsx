@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { Check, Clock3, Headset, Palette, ShieldCheck, Shirt, Zap } from "lucide-react"
+import { Headset, Palette, Shirt, Zap } from "lucide-react"
 import { SectionHeader } from "@/components/site/SectionHeader"
 
 const BENEFITS = [
