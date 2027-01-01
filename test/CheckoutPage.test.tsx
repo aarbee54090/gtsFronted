@@ -68,8 +68,7 @@ describe("CheckoutPage", () => {
     saveOrderDraft(sampleDraft)
     render(<CheckoutPage />)
     await waitFor(() => {
-      expect(screen.getByText("Rs 500")).toBeInTheDocument()
-      expect(screen.getByText("Rs 500")).toBeInTheDocument()
+      expect(screen.getAllByText("Rs 500")).toHaveLength(2)
     })
   })
 
